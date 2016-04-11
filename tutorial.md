@@ -1,4 +1,4 @@
-# Welcome to the 2Dgames wiki!
+# お猿さん専用チュートリアル
 
 * とりあえずこれやっとこ
 
